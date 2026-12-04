@@ -27,6 +27,7 @@ import PIL.ImageChops        # noqa: F401
 import __future__           # noqa: F401
 import asyncio               # noqa: F401
 import base64                # noqa: F401
+import bisect                # noqa: F401  ← db_reader.py: a reading's place on the Charts axis
 import calendar              # noqa: F401
 import collections           # noqa: F401
 import contextlib            # noqa: F401
