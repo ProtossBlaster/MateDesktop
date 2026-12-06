@@ -16,9 +16,9 @@ on:
   workflow_dispatch:
     inputs:
       mate_ref:
-        description: "Mate tag to seed the payload from (default: v5.8.0)"
+        description: "Mate tag to seed the payload from (default: v5.9.0)"
         required: false
-        default: v5.8.0
+        default: v5.9.0
         type: string
 
 permissions:
