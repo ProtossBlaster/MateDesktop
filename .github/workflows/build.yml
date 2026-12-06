@@ -28,7 +28,7 @@ permissions:
 
 env:
   MATE_REPO_URL: https://github.com/ProtossBlaster/leapmotor-mate.git
-  DEFAULT_MATE_REF: v5.8.0
+  DEFAULT_MATE_REF: v5.9.0
 
 jobs:
   macos:
