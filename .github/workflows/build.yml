@@ -16,9 +16,9 @@ on:
   workflow_dispatch:
     inputs:
       mate_ref:
-        description: "Mate tag to seed the payload from (default: v5.10.4)"
+        description: "Mate tag to seed the payload from (default: v5.10.5)"
         required: false
-        default: v5.10.4
+        default: v5.10.5
         type: string
 
 permissions:
@@ -28,7 +28,7 @@ permissions:
 
 env:
   MATE_REPO_URL: https://github.com/ProtossBlaster/leapmotor-mate.git
-  DEFAULT_MATE_REF: v5.10.4
+  DEFAULT_MATE_REF: v5.10.5
 
 jobs:
   macos:
